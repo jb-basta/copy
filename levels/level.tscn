@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://voiytgbj4xlm"]
+
+[ext_resource type="Script" uid="uid://bgmddprltntj2" path="res://levels/world_environment.gd" id="1_5mrsh"]
+[ext_resource type="Texture2D" uid="uid://g0j6eukh60mu" path="res://icon.svg" id="1_hjsbj"]
+[ext_resource type="PackedScene" uid="uid://cy5n7t8m1npot" path="res://player/player.tscn" id="2_cwqvt"]
+[ext_resource type="PackedScene" uid="uid://dep6iq0byp5xb" path="res://scenery/house_interior.tscn" id="3_cwqvt"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_hjsbj"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_cwqvt"]
+sky_material = SubResource("ProceduralSkyMaterial_hjsbj")
+
+[sub_resource type="Environment" id="Environment_5mrsh"]
+background_mode = 2
+sky = SubResource("Sky_cwqvt")
+tonemap_mode = 2
+glow_enabled = true
+adjustment_enabled = true
+adjustment_brightness = 0.82
+adjustment_saturation = 2.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5mrsh"]
+size = Vector3(15, 1, 15)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_safpt"]
+albedo_texture = ExtResource("1_hjsbj")
+uv1_scale = Vector3(3, 2, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_gjl0y"]
+
+[node name="Level" type="Node3D" unique_id=1112226671]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1247099579 groups=["world_environment"]]
+environment = SubResource("Environment_5mrsh")
+script = ExtResource("1_5mrsh")
+
+[node name="Floor" type="StaticBody3D" parent="." unique_id=2061967540]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor" unique_id=1037806752]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.24457, 0, 0)
+shape = SubResource("BoxShape3D_5mrsh")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Floor" unique_id=1596734098]
+transform = Transform3D(40, 0, 0, 0, 1, 0, 0, 0, 40, -66.99754, 0, 4.180608)
+material_override = SubResource("StandardMaterial3D_safpt")
+mesh = SubResource("BoxMesh_gjl0y")
+
+[node name="Player" parent="." unique_id=1923137767 instance=ExtResource("2_cwqvt")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.2717886, 0.9382298, 0.11609578)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=75226046]
+transform = Transform3D(1, 0, 0, 0, 0.56640625, 0.8241262, 0, -0.8241262, 0.56640625, 0, 6.6367426, 0)
+visible = false
+shadow_enabled = true
+
+[node name="Sketchfab_Scene" parent="." unique_id=1998289104 instance=ExtResource("3_cwqvt")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -3.0443432, 0, -0.8634796)

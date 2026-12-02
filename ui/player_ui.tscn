@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://c2dd033a2j0ss"]
+
+[ext_resource type="Texture2D" uid="uid://ddudw28t2b3c5" path="res://glb_models/Untitled-2.png" id="1_cfom6"]
+[ext_resource type="Script" uid="uid://c1mvb0n4p5mlh" path="res://scripts/player_ui.gd" id="1_ehg4m"]
+[ext_resource type="PackedScene" uid="uid://y5rh8om0tt2o" path="res://ui/pause_menu.tscn" id="2_vq5xy"]
+[ext_resource type="PackedScene" uid="uid://3md0vxu2ni46" path="res://ui/tas_ui.tscn" id="3_iwa1g"]
+
+[node name="player_UI" type="Control" unique_id=674221913]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_ehg4m")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1848204319]
+
+[node name="crosshair" type="CenterContainer" parent="CanvasLayer" unique_id=1956827391]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = -5.0
+offset_bottom = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="crosshairtex" type="TextureRect" parent="CanvasLayer/crosshair" unique_id=18667848]
+layout_mode = 2
+texture = ExtResource("1_cfom6")
+expand_mode = 1
+stretch_mode = 3
+
+[node name="task_ui" parent="." unique_id=1227186583 instance=ExtResource("3_iwa1g")]
+
+[node name="pause_menu" parent="." unique_id=143400973 instance=ExtResource("2_vq5xy")]
+process_mode = 3
+
+[node name="ColorRect" parent="pause_menu" index="0" unique_id=2008088537]
+offset_right = 385.0
+mouse_filter = 2
+
+[node name="ColorRect2" parent="pause_menu" index="1" unique_id=536344299]
+offset_right = 359.0
+mouse_filter = 2
+
+[node name="RichTextLabel" parent="pause_menu" index="2" unique_id=1011404467]
+offset_left = 85.0
+offset_right = 288.0
+
+[node name="resume" parent="pause_menu" index="3" unique_id=19011393]
+process_mode = 3
+offset_left = 110.0
+offset_right = 257.0
+
+[node name="settings" parent="pause_menu" index="4" unique_id=718284186]
+offset_left = 110.0
+offset_right = 257.0
+
+[node name="main menu" parent="pause_menu" index="5" unique_id=1875019688]
+offset_left = 110.0
+offset_right = 257.0
+
+[node name="quit game" parent="pause_menu" index="6" unique_id=501027850]
+offset_left = 110.0
+offset_right = 257.0
+
+[editable path="pause_menu"]

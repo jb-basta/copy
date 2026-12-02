@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://y5rh8om0tt2o"]
+
+[ext_resource type="Script" uid="uid://ckmexvvbahwqy" path="res://ui/pause_menu.gd" id="1_50142"]
+
+[node name="pause_menu" type="CanvasLayer" unique_id=143400973]
+scale = Vector2(2, 2)
+transform = Transform2D(2, 0, 0, 2, 0, 0)
+follow_viewport_enabled = true
+script = ExtResource("1_50142")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2008088537]
+offset_right = 348.0
+offset_bottom = 648.0
+color = Color(0.66045535, 0.54922163, 0.36414337, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=536344299]
+modulate = Color(0.9207662, 0.9866728, 0.982402, 1)
+offset_right = 332.0
+offset_bottom = 648.0
+color = Color(0.70980394, 0.7294118, 0.7764706, 1)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1011404467]
+offset_left = 76.0
+offset_top = 44.0
+offset_right = 279.0
+offset_bottom = 122.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 50
+text = "PAUSED"
+
+[node name="resume" type="Button" parent="." unique_id=19011393]
+offset_left = 91.0
+offset_top = 214.0
+offset_right = 238.0
+offset_bottom = 260.0
+text = "RESUME"
+
+[node name="settings" type="Button" parent="." unique_id=718284186]
+offset_left = 91.0
+offset_top = 293.0
+offset_right = 238.0
+offset_bottom = 339.0
+text = "SETTINGS"
+
+[node name="main menu" type="Button" parent="." unique_id=1875019688]
+offset_left = 91.0
+offset_top = 370.0
+offset_right = 238.0
+offset_bottom = 416.0
+text = "MAIN MENU"
+
+[node name="quit game" type="Button" parent="." unique_id=501027850]
+offset_left = 91.0
+offset_top = 446.0
+offset_right = 238.0
+offset_bottom = 492.0
+text = "QUIT GAME"

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bhrcg6r6p8a5v"]
+
+[ext_resource type="PackedScene" uid="uid://drdpmxfsaih8c" path="res://external models/wooden_picture_frame_with_photo.glb" id="1_g1jhj"]
+
+[node name="Picture Frame" unique_id=1113255415 instance=ExtResource("1_g1jhj")]
+
+[node name="Cube_002_Image_001_0" parent="Sketchfab_model/ef2ee544f1e44d7890cf6f0f74da2c34_fbx/RootNode/Cube_002" parent_id_path=PackedInt32Array(1190781290) index="3" unique_id=1290734527]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.027155519, 0.0076992065)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." index="1" unique_id=841989943]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.005675018, 0.80612844, 0.63112867)
+visible = false
+light_color = Color(1, 1, 0.6039216, 1)
+light_energy = 2.0
+distance_fade_enabled = true
+omni_range = 2.0

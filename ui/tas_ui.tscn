@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://3md0vxu2ni46"]
+
+[node name="task_ui" type="CanvasLayer" unique_id=1227186583]
+visible = false
+
+[node name="task" type="RichTextLabel" parent="." unique_id=1635588829]
+offset_left = 28.0
+offset_right = 284.0
+offset_bottom = 40.0
+theme_override_font_sizes/normal_font_size = 25
+text = "Objective:"
+
+[node name="task_text" type="RichTextLabel" parent="." unique_id=1938722026]
+offset_left = 31.0
+offset_top = 39.0
+offset_right = 384.0
+offset_bottom = 79.0
+theme_override_font_sizes/normal_font_size = 25
+text = "lorem ipsum"

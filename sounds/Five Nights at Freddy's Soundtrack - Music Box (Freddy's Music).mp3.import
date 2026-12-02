@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://csrwix7pexfoh"
+path="res://.godot/imported/Five Nights at Freddy's Soundtrack - Music Box (Freddy's Music).mp3-93bf79415388cd16408c9bce857b3177.mp3str"
+
+[deps]
+
+source_file="res://sounds/Five Nights at Freddy's Soundtrack - Music Box (Freddy's Music).mp3"
+dest_files=["res://.godot/imported/Five Nights at Freddy's Soundtrack - Music Box (Freddy's Music).mp3-93bf79415388cd16408c9bce857b3177.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

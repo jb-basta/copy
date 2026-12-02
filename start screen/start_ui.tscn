@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://cwdcgfy4goe80"]
+
+[ext_resource type="Script" uid="uid://bctqb20pu5m0e" path="res://scenery/start_ui.gd" id="1_3sk5c"]
+[ext_resource type="Texture2D" uid="uid://3xleltfc13xi" path="res://start screen/bg.png" id="1_305eq"]
+[ext_resource type="FontFile" uid="uid://3o45vc14y5oh" path="res://start screen/Bubblegum.ttf" id="2_3sk5c"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xbqdw"]
+texture = ExtResource("1_305eq")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_toj8c"]
+bg_color = Color(0.43438324, 0.21233663, 0.09780324, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.35686275)
+shadow_size = 5
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_305eq"]
+bg_color = Color(0.27765843, 0.11222484, 0.017702226, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3sk5c"]
+bg_color = Color(0.34707665, 0.16089925, 0.028235376, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_305eq"]
+
+[node name="StartUi" type="Control" unique_id=695471205]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3sk5c")
+
+[node name="Panel" type="Panel" parent="." unique_id=1633851989]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_xbqdw")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1708977961]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -153.5
+offset_top = 72.75
+offset_right = 153.5
+offset_bottom = 257.75
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1888688386]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_3sk5c")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_toj8c")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_305eq")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3sk5c")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_305eq")
+text = "START"
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=882997057]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_3sk5c")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_toj8c")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_305eq")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3sk5c")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_305eq")
+text = "SETTINGS"
+
+[node name="Button3" type="Button" parent="VBoxContainer" unique_id=1125425177]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_3sk5c")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_toj8c")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_305eq")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3sk5c")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_305eq")
+text = "EXIT
+"
+
+[node name="Label" type="Label" parent="." unique_id=1332029962]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -336.0
+offset_top = -16.0
+offset_right = 336.0
+offset_bottom = 59.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_3sk5c")
+theme_override_font_sizes/font_size = 70
+text = "Echoes in the Room"
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button2" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button3" to="." method="_on_exit_pressed"]

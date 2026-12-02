@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://bv13yd500733f"]
+
+[ext_resource type="Script" uid="uid://sow4x5qor5uj" path="res://cutscenes/ending_sequence.gd" id="1_x0pdp"]
+[ext_resource type="PackedScene" uid="uid://ou3ecmmyaisx" path="res://cutscenes/sketchfab_scene.tscn" id="2_7brvl"]
+[ext_resource type="PackedScene" uid="uid://vagewcrtftra" path="res://cutscenes/car.tscn" id="3_bjenc"]
+[ext_resource type="AudioStream" uid="uid://da4m1hy14ouir" path="res://sounds/Running car free sound FX Cinematic Sound Effects.mp3" id="4_kft3v"]
+[ext_resource type="Texture2D" uid="uid://v3pwq7jouo04" path="res://external models/citrus_orchard_road_puresky_4k.exr" id="11_gtlml"]
+
+[sub_resource type="Animation" id="Animation_cbxyf"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("car:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-39.70736, 0.0031966865, 5.7170653)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Camera3D:current")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_rg0i8"]
+resource_name = "car_ending"
+length = 10.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("car:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 10),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-39.70736, 0.0031966865, 5.7170653), Vector3(-27.325096, 0.0031966865, 5.7170653)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Camera3D:current")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_x0pdp"]
+_data = {
+&"RESET": SubResource("Animation_cbxyf"),
+&"car_ending": SubResource("Animation_rg0i8")
+}
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_rg0i8"]
+panorama = ExtResource("11_gtlml")
+filter = false
+
+[sub_resource type="Sky" id="Sky_fynay"]
+sky_material = SubResource("PanoramaSkyMaterial_rg0i8")
+
+[sub_resource type="Environment" id="Environment_x0pdp"]
+background_mode = 2
+sky = SubResource("Sky_fynay")
+tonemap_mode = 2
+tonemap_exposure = 0.51
+ssr_enabled = true
+ssao_enabled = true
+glow_enabled = true
+glow_intensity = 1.2
+adjustment_enabled = true
+
+[node name="Ending" type="Node3D" unique_id=1570543471]
+script = ExtResource("1_x0pdp")
+
+[node name="Sketchfab_Scene" parent="." unique_id=1327379438 instance=ExtResource("2_7brvl")]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 3.673781, 0, 0)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1645554661]
+transform = Transform3D(-4.371139e-08, 0.21473533, -0.9766723, 0, 0.9766723, 0.21473533, 1, 9.38638e-09, -4.2691703e-08, -39.80196, 0.4228436, 5.518569)
+current = true
+
+[node name="car" parent="." unique_id=12706967 instance=ExtResource("3_bjenc")]
+transform = Transform3D(-6.5567085e-09, 0, 0.15, 0, 0.15, 0, -0.15, 0, -6.5567085e-09, -39.70736, 0.0031966865, 5.7170653)
+
+[node name="AudioStreamPlayer3D2" type="AudioStreamPlayer3D" parent="car" unique_id=1096057037]
+stream = ExtResource("4_kft3v")
+volume_db = -20.935
+max_db = -20.236
+autoplay = true
+doppler_tracking = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=330008848]
+libraries/ = SubResource("AnimationLibrary_x0pdp")
+autoplay = &"car_ending"
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1795631989]
+environment = SubResource("Environment_x0pdp")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1207745808]
+transform = Transform3D(0.98447526, -0.15701997, 0.07844266, -0.17261644, -0.7851047, 0.5948228, -0.03181336, -0.59912884, -0.80002034, -3.6773582, 1.0309228, -1.963742)
+shadow_enabled = true
+shadow_blur = 0.0

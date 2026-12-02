@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bbnos06dpx2b"]
+
+[ext_resource type="PackedScene" uid="uid://ccyddwpwcm2ro" path="res://external models/sfm_telephone.glb" id="1_2ynq2"]
+[ext_resource type="Script" uid="uid://b6tlwwc1tkiqx" path="res://telephone.gd" id="2_w4ohn"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w4ohn"]
+size = Vector3(11.05835, 8.896454, 14.097553)
+
+[node name="Telephone" unique_id=617416813 instance=ExtResource("1_2ynq2")]
+transform = Transform3D(0.05, 0, 0, 0, 0.05, 0, 0, 0, 0.05, 0, 0, 0)
+script = ExtResource("2_w4ohn")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=138502087]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=1253449321]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0960871, 4.525057, 0.52835274)
+shape = SubResource("BoxShape3D_w4ohn")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." index="2" unique_id=1174697614]
+transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, 1.6857421, 15.920831, 1.9819361)
+light_color = Color(1, 1, 0.6039216, 1)
+light_energy = 5.436
+omni_range = 0.848

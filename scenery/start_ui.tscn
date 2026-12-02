@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cinns66rrjc8b"]
+
+[ext_resource type="PackedScene" uid="uid://cwdcgfy4goe80" path="res://start screen/start_ui.tscn" id="1_5etx0"]
+[ext_resource type="FontFile" uid="uid://3o45vc14y5oh" path="res://start screen/Bubblegum.ttf" id="2_v00v3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_toj8c"]
+bg_color = Color(0.43438324, 0.21233663, 0.09780324, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.35686275)
+shadow_size = 5
+shadow_offset = Vector2(0, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_305eq"]
+bg_color = Color(0.27765843, 0.11222484, 0.017702226, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3sk5c"]
+bg_color = Color(0.34707665, 0.16089925, 0.028235376, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_305eq"]
+
+[node name="StartUi" unique_id=695471205 instance=ExtResource("1_5etx0")]
+
+[node name="Button4" type="Button" parent="VBoxContainer" parent_id_path=PackedInt32Array(1708977961) index="2" unique_id=809276984]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("2_v00v3")
+theme_override_font_sizes/font_size = 38
+theme_override_styles/normal = SubResource("StyleBoxFlat_toj8c")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_305eq")
+theme_override_styles/hover = SubResource("StyleBoxFlat_3sk5c")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_305eq")
+text = "Leaderboard"
+
+[connection signal="pressed" from="VBoxContainer/Button4" to="." method="_on_leaderboard_pressed"]

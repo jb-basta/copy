@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bb7orjc8sv5mn"]
+
+[ext_resource type="PackedScene" uid="uid://qr70vts0ufkp" path="res://glb_models/type_writer_1900.glb" id="1_bkqqx"]
+[ext_resource type="Script" uid="uid://cvcy8yas4ionx" path="res://scripts/type_writer_interact.gd" id="2_agcxm"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_agcxm"]
+size = Vector3(0.61935425, 0.43554688, 0.61431885)
+
+[node name="type_writer" unique_id=2022585495 instance=ExtResource("1_bkqqx")]
+script = ExtResource("2_agcxm")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." index="1" unique_id=432554676]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0074628294, 0.0017419457, 0.32497454)
+light_color = Color(1, 1, 0.6039216, 1)
+light_energy = 2.0
+omni_range = 2.5
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="2" unique_id=985345859]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=20207806]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00074768066, -0.05078125, 0.26327515)
+shape = SubResource("BoxShape3D_agcxm")

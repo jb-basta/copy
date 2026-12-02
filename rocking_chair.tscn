@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cbddc8sw0bhjy"]
+
+[ext_resource type="PackedScene" uid="uid://db8viv6d6cwbo" path="res://external models/rocking_chair (1).glb" id="1_dj10n"]
+[ext_resource type="Script" uid="uid://b4sbv6t77l75p" path="res://scripts/rocking_chair.gd" id="2_f6akq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_f6akq"]
+size = Vector3(0.48242188, 0.77285767, 0.49124146)
+
+[node name="Rocking_Chair" unique_id=1873804751 instance=ExtResource("1_dj10n")]
+script = ExtResource("2_f6akq")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=1593811990]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=484066236]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.061035156, 0.43644714, -0.0013885498)
+shape = SubResource("BoxShape3D_f6akq")

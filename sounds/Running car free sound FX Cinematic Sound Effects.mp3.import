@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://da4m1hy14ouir"
+path="res://.godot/imported/Running car free sound FX Cinematic Sound Effects.mp3-13587ee58ea71f4ca519371abaf47028.mp3str"
+
+[deps]
+
+source_file="res://sounds/Running car free sound FX Cinematic Sound Effects.mp3"
+dest_files=["res://.godot/imported/Running car free sound FX Cinematic Sound Effects.mp3-13587ee58ea71f4ca519371abaf47028.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

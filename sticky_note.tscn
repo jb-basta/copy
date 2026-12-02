@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://c546doxynx4g4"]
+
+[ext_resource type="Script" uid="uid://ddkgg706dbfk2" path="res://scripts/sticky_note.gd" id="1_rlmwi"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_igg03"]
+size = Vector3(1, 1, 0.051704407)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rlmwi"]
+albedo_color = Color(1, 1, 0.44705883, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2rctg"]
+
+[node name="StickyNote" type="StaticBody3D" unique_id=1572331576]
+script = ExtResource("1_rlmwi")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1035839786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.0005105436)
+shape = SubResource("BoxShape3D_igg03")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=566300007]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.05, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_rlmwi")
+mesh = SubResource("BoxMesh_2rctg")
+
+[node name="Label3D" type="Label3D" parent="." unique_id=1584556378]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.006030649, 0.16376877, 0.051933706)
+outline_modulate = Color(0.3953672, 0.39536718, 0.39536715, 1)
+text = "STICKY 
+NOTES"
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1215988468]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.005675018, 0.054216355, 0.31789488)
+light_color = Color(1, 1, 0.6039216, 1)
+light_energy = 0.416
+distance_fade_enabled = true
+omni_range = 0.5

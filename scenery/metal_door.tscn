@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cue1kdin3xs0q"]
+
+[ext_resource type="PackedScene" uid="uid://bvnj60iwafubh" path="res://scenery/door.tscn" id="1_rski3"]
+[ext_resource type="Script" uid="uid://l6tyk74k710i" path="res://scripts/metal_door.gd" id="2_7gsak"]
+[ext_resource type="Texture2D" uid="uid://cjqrb3l3apf05" path="res://glb_models/house_interior_77.png" id="3_iv6eh"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2nscm"]
+albedo_texture = ExtResource("3_iv6eh")
+
+[node name="MetalDoor" unique_id=1302870644 instance=ExtResource("1_rski3")]
+script = ExtResource("2_7gsak")
+
+[node name="MeshInstance3D" parent="hinge" parent_id_path=PackedInt32Array(1512401745) index="0" unique_id=487334435]
+material_override = SubResource("StandardMaterial3D_2nscm")

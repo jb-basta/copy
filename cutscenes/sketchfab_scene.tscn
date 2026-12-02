@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://ou3ecmmyaisx"]
+
+[ext_resource type="PackedScene" uid="uid://cwa7byrtv6mqq" path="res://external models/neighborhood.glb" id="1_l08o8"]
+
+[node name="Sketchfab_Scene" unique_id=1327379438 instance=ExtResource("1_l08o8")]
+
+[node name="building_007_buildings_0" parent="Sketchfab_model/e29e509edcfa4061a3e9af9aceae3d6e_fbx/RootNode/floor013 (1) (merge)/building_007" parent_id_path=PackedInt32Array(607338927) index="0" unique_id=1522511127]
+transform = Transform3D(1, 2.842171e-14, -1.1320343e-23, -2.842171e-14, 1, -1.0587912e-22, 3.1331283e-24, 0, 1, 26.242523, -3.8146973e-06, 0.64283466)
+visible = false

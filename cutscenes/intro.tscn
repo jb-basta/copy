@@ -1,0 +1,414 @@
+[gd_scene format=3 uid="uid://d2ucuuic6djvl"]
+
+[ext_resource type="Script" uid="uid://cmyq8gtaqyiuh" path="res://cutscenes/intro_sequence.gd" id="1_jtxkx"]
+[ext_resource type="PackedScene" uid="uid://ou3ecmmyaisx" path="res://cutscenes/sketchfab_scene.tscn" id="1_mbx7u"]
+[ext_resource type="PackedScene" uid="uid://vagewcrtftra" path="res://cutscenes/car.tscn" id="2_fynay"]
+[ext_resource type="AudioStream" uid="uid://da4m1hy14ouir" path="res://sounds/Running car free sound FX Cinematic Sound Effects.mp3" id="3_75nhy"]
+[ext_resource type="Texture2D" uid="uid://v3pwq7jouo04" path="res://external models/citrus_orchard_road_puresky_4k.exr" id="3_fynay"]
+[ext_resource type="AudioStream" uid="uid://bf2rxf5m663mh" path="res://voice_lines/parent_line_1.mp3" id="5_584oq"]
+[ext_resource type="AudioStream" uid="uid://bm2xbqmioymmb" path="res://voice_lines/parent_line_2.mp3" id="6_sw2hi"]
+[ext_resource type="AudioStream" uid="uid://du4adxt2tddct" path="res://voice_lines/parent_line_3.mp3" id="7_jtxkx"]
+[ext_resource type="AudioStream" uid="uid://bjsh8bv288igx" path="res://voice_lines/parent_line_4.mp3" id="8_v5yiu"]
+[ext_resource type="AudioStream" uid="uid://bpjfaahg82egd" path="res://voice_lines/parent_line_5.mp3" id="9_0xg2e"]
+[ext_resource type="AudioStream" uid="uid://85n3mec58fgs" path="res://voice_lines/parent_line_6.mp3" id="10_8edc5"]
+
+[sub_resource type="Animation" id="Animation_mbx7u"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("car:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-3.7373137, 0, -0.24521083)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("car:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = false
+tracks/2/path = NodePath("View1:current")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("View2:current")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("View3:current")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("View4:current")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("View5:current")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("View6:current")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("View7:current")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("View8:current")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("View8:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-4.3691554, 0.037556946, 0.5727558)]
+}
+
+[sub_resource type="Animation" id="Animation_fynay"]
+resource_name = "new_animation"
+length = 47.933334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("car:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 10, 20, 25, 26.077763, 34.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-3.7373137, 0, -0.33961213), Vector3(-3.7373137, 0, 0.57125044), Vector3(-3.2111468, 0, 0.57125044), Vector3(-3.2111468, 0, 0.26223183), Vector3(-3.759443, 0, 0.5510213), Vector3(-4.3220396, 0, 0.5510213)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("car:rotation")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 10, 20, 26.077763, 34.933334),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector3(0, 0, 0), Vector3(0, 1.5707964, 0), Vector3(0, -3.1346114, 0), Vector3(0, -1.5707964, 0), Vector3(0, -1.5707964, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("View1:current")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 3.5688493),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("View2:current")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(3.5688493, 12.293007),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("View3:current")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(12.293007, 16.167316),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("View4:current")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(16.167316, 20.12315),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("View5:current")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(20.12315, 24.733334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("View6:current")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(24.74384, 30),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("View7:current")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(30, 33.366665),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("View8:current")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(33.3667),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("View8:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(33.3667),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-4.3691554, 0.037556946, 0.5727558)]
+}
+tracks/11/type = "audio"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("VoicePlayer")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("5_584oq")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("6_sw2hi")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("7_jtxkx")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("8_v5yiu")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("9_0xg2e")
+}, {
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("10_8edc5")
+}],
+"times": PackedFloat32Array(0.3, 3.1, 7.0333333, 12.6, 22.2, 32.233334)
+}
+tracks/11/use_blend = true
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_75nhy"]
+_data = {
+&"RESET": SubResource("Animation_mbx7u"),
+&"new_animation": SubResource("Animation_fynay")
+}
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_75nhy"]
+panorama = ExtResource("3_fynay")
+filter = false
+
+[sub_resource type="Sky" id="Sky_fynay"]
+sky_material = SubResource("PanoramaSkyMaterial_75nhy")
+
+[sub_resource type="Environment" id="Environment_75nhy"]
+background_mode = 2
+sky = SubResource("Sky_fynay")
+tonemap_mode = 2
+tonemap_exposure = 0.51
+ssr_enabled = true
+ssao_enabled = true
+glow_enabled = true
+glow_intensity = 1.2
+adjustment_enabled = true
+
+[node name="Intro" type="Node3D" unique_id=406528666]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.581913, 0, 0)
+script = ExtResource("1_jtxkx")
+
+[node name="Sketchfab_Scene" parent="." unique_id=1327379438 instance=ExtResource("1_mbx7u")]
+
+[node name="car" parent="." unique_id=12706967 instance=ExtResource("2_fynay")]
+transform = Transform3D(0.015, 0, 0, 0, 0.015, 0, 0, 0, 0.015, -3.7373137, 0, -0.24521083)
+
+[node name="AudioStreamPlayer3D2" type="AudioStreamPlayer3D" parent="car" unique_id=656579166]
+stream = ExtResource("3_75nhy")
+volume_db = -65.046
+max_db = -20.236
+autoplay = true
+doppler_tracking = 1
+
+[node name="View1" type="Camera3D" parent="." unique_id=1504279988]
+transform = Transform3D(-0.993961, 0, 0.10973427, 0, 1, 0, -0.10973427, 0, -0.993961, -3.6886485, 0.037556946, -0.33405125)
+near = 0.001
+
+[node name="View2" type="Camera3D" parent="." unique_id=1225882354]
+transform = Transform3D(0.9770456, 0, 0.21303038, 0, 1, 0, -0.21303038, 0, 0.9770456, -3.6807125, 0.037556946, 0.5998494)
+current = true
+near = 0.001
+
+[node name="View3" type="Camera3D" parent="." unique_id=107407340]
+transform = Transform3D(0.26555607, 0, -0.9640954, 0, 1, 0, 0.9640954, 0, 0.26555607, -3.6771116, 0.02414985, 0.58440065)
+current = true
+near = 0.001
+
+[node name="View4" type="Camera3D" parent="." unique_id=2022825394]
+transform = Transform3D(0.3009919, -0.11654421, 0.9464784, 0.051912375, 0.9930349, 0.10576813, -0.9522127, 0.017298598, 0.3049455, -3.2175798, 0.022583917, 0.5865534)
+current = true
+near = 0.001
+
+[node name="View5" type="Camera3D" parent="." unique_id=1509456576]
+transform = Transform3D(-0.9847611, 0.068505615, -0.1598511, 0.05191238, 0.9930349, 0.10576814, 0.16598341, 0.09585811, -0.9814585, -3.2175798, 0.022583917, 0.34558547)
+current = true
+near = 0.001
+
+[node name="View6" type="Camera3D" parent="." unique_id=810541354]
+transform = Transform3D(0.40058893, 0, 0.9162579, 0, 1, 0, -0.9162579, 0, 0.40058893, -3.7659254, 0.037556946, 0.5998494)
+current = true
+near = 0.001
+
+[node name="View7" type="Camera3D" parent="." unique_id=1385764094]
+transform = Transform3D(0.46793, 0, -0.8837655, 0, 1, 0, 0.8837655, 0, 0.46793, -4.168496, 0.028797295, 0.58820516)
+current = true
+near = 0.001
+
+[node name="View8" type="Camera3D" parent="." unique_id=1793909401]
+transform = Transform3D(0.37568527, 0.28224683, -0.88272154, -0.04741098, 0.9571005, 0.28585115, 0.9255338, -0.065539375, 0.37295017, -4.3691554, 0.037556946, 0.5727558)
+current = true
+near = 0.001
+
+[node name="drive_sequence" type="AnimationPlayer" parent="." unique_id=1327268237]
+libraries/ = SubResource("AnimationLibrary_75nhy")
+autoplay = &"new_animation"
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=710875462]
+environment = SubResource("Environment_75nhy")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1031472051]
+transform = Transform3D(0.98447526, -0.15701997, 0.07844266, -0.17261644, -0.7851047, 0.5948228, -0.03181336, -0.59912884, -0.80002034, -3.6773582, 1.0309228, -1.963742)
+shadow_enabled = true
+shadow_blur = 0.0
+
+[node name="VoicePlayer" type="AudioStreamPlayer2D" parent="." unique_id=1482835016]
+volume_db = 3.5
+bus = &"Voice"

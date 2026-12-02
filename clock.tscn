@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cbicenv4ud1wr"]
+
+[ext_resource type="PackedScene" uid="uid://cbiwt6etfkhcm" path="res://glb_models/clock.glb" id="1_kig64"]
+[ext_resource type="Script" uid="uid://cx7eblm60jqd7" path="res://scripts/clock_interact.gd" id="2_4n1wf"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kig64"]
+size = Vector3(1.1581287, 0.6401367, 1.116394)
+
+[node name="clock" type="Node3D" unique_id=1344771561]
+script = ExtResource("2_4n1wf")
+
+[node name="Sketchfab_Scene" parent="." unique_id=171775306 instance=ExtResource("1_kig64")]
+transform = Transform3D(0.2942358, 0, 0, 0, 0.27394158, 0, 0, 0, 0.2670583, 0, 0, 0)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=695834062]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=197054110]
+transform = Transform3D(1.5199411, 0, 0, 0, 0.24882954, 0, 0, 0, 1.4357661, 0, 0.08340892, 0)
+shape = SubResource("BoxShape3D_kig64")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1504450275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06753874, 1.2253726, -0.1749472)
+light_color = Color(1, 1, 0.6039216, 1)
+light_energy = 0.733
+omni_range = 4.0

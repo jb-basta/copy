@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bpperwndeaakn"]
+
+[ext_resource type="PackedScene" uid="uid://b5tlibqttqs5w" path="res://external models/living_roomkitchenbedroom.glb" id="1_tt30a"]
+[ext_resource type="PackedScene" uid="uid://cp1d1buy4hxx4" path="res://grandma.tscn" id="2_1ey7h"]
+[ext_resource type="PackedScene" uid="uid://bb7orjc8sv5mn" path="res://scenery/type_writer.tscn" id="3_o1ld7"]
+
+[node name="home" unique_id=953260809 instance=ExtResource("1_tt30a")]
+transform = Transform3D(0.04, 0, 0, 0, 0.04, 0, 0, 0, 0.04, 0, 0, 0)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." index="1" unique_id=1654464474]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1484509, -1.306901, -251.4387)
+light_energy = 5.08
+
+[node name="Grandma" parent="." index="2" unique_id=1692739754 instance=ExtResource("2_1ey7h")]
+transform = Transform3D(6.9180064, 0, -34.30949, 0, 35, 0, 34.30949, 0, 6.9180064, 20.32822, -116.720955, -256.90015)
+
+[node name="Camera3D" type="Camera3D" parent="." index="3" unique_id=1030867406]
+transform = Transform3D(1.1571761, 0, -24.973206, 0, 25, 0, 24.973206, 0, 1.1571761, -70.78956, -70.56723, -233.62881)
+
+[node name="type_writer" parent="." index="4" unique_id=2022585495 instance=ExtResource("3_o1ld7")]
+transform = Transform3D(1.1447802, 0, -39.983616, 0, 39.999996, 0, 39.983616, 0, 1.1447802, -19.386364, -71.47484, -225.48172)

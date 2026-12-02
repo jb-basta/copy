@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://v5yeaexi1evr"]
+
+[ext_resource type="AudioStream" uid="uid://ca4g2dtepekqo" path="res://scenery/WHITE SPACEOMORI [Music Box].mp3" id="1_3rs2n"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" unique_id=859550192]
+stream = ExtResource("1_3rs2n")
+volume_db = -9.178

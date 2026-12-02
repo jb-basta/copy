@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://cp1d1buy4hxx4"]
+
+[ext_resource type="PackedScene" uid="uid://bw2s771l70w3i" path="res://external models/old_lady.glb" id="1_r5kst"]
+
+[node name="Grandma" unique_id=1692739754 instance=ExtResource("1_r5kst")]

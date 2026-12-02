@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://buujlbrg7iao7"]
+
+[ext_resource type="Script" uid="uid://d1xxwdcr676lj" path="res://player/typewriter_minigame.gd" id="1_3mxdo"]
+
+[node name="TypewriterMinigame" type="CanvasLayer" unique_id=2010043045]
+script = ExtResource("1_3mxdo")
+
+[node name="Background" type="ColorRect" parent="." unique_id=2085626732]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.9607843, 0.92156863, 0.8235294, 0.78431374)
+
+[node name="Container" type="VBoxContainer" parent="Background" unique_id=1461231284]
+custom_minimum_size = Vector2(600, 350)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -34.0
+offset_top = -48.5
+offset_right = 34.0
+offset_bottom = 48.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="StoryLabel" type="Label" parent="Background/Container" unique_id=1035361435]
+layout_mode = 2
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 20
+
+[node name="PromptLabel" type="Label" parent="Background/Container" unique_id=2096737712]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.19607843, 0.11764706, 0.003921569, 1)
+theme_override_constants/outline_size = 1
+theme_override_font_sizes/font_size = 22
+
+[node name="InputField" type="LineEdit" parent="Background/Container" unique_id=324720094]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+
+[node name="CloseButton" type="Button" parent="Background/Container" unique_id=1101424632]
+layout_mode = 2

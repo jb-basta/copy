@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://juep2nwbdulw"]
+
+[ext_resource type="PackedScene" uid="uid://dr2m2gxrvhetr" path="res://external models/two_stories_with_interiors.glb" id="1_hhyeo"]
+[ext_resource type="PackedScene" uid="uid://dve384ksf81vf" path="res://cutscenes/music box.tscn" id="2_gljqu"]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_gljqu"]
+
+[node name="Sketchfab_Scene" unique_id=1068331711 instance=ExtResource("1_hhyeo")]
+
+[node name="dp_pl_tree_lombardy_117_trunk_0" parent="Sketchfab_model/3863df319dc04540b1a362feb60bab9a_fbx/Object_2/RootNode/DID00D516C41200E31CB417/Level_0_0/Level_0_OutsideBlock-00-00/p_pl_tree_lombardy_117/dp_pl_tree_lombardy_117/Object_851" parent_id_path=PackedInt32Array(1903296594) index="3" unique_id=1940574464]
+visible = false
+
+[node name="body_09_closet_01_[\'body\']_0" parent="Sketchfab_model/3863df319dc04540b1a362feb60bab9a_fbx/Object_2/RootNode/DID00D516C41200E31CB417/Level_1_1/Level_1_Bedroom/pl_09_closet_01_213/body20" parent_id_path=PackedInt32Array(365727042) index="0" unique_id=470996899]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4305115e-06, -14.276289, 0)
+visible = false
+
+[node name="door" parent="Sketchfab_model/3863df319dc04540b1a362feb60bab9a_fbx/Object_2/RootNode/DID00D516C41200E31CB417/Level_1_1/Level_1_Bedroom/pl_09_closet_01_213" parent_id_path=PackedInt32Array(1603751741) index="1" unique_id=1148465243]
+visible = false
+
+[node name="door_09_closet_01_[\'door\']_0" parent="Sketchfab_model/3863df319dc04540b1a362feb60bab9a_fbx/Object_2/RootNode/DID00D516C41200E31CB417/Level_1_1/Level_1_Bedroom/pl_09_closet_01_213/door" index="0" unique_id=2031837704]
+visible = false
+
+[node name="pl_07_skirting_02_218" parent="Sketchfab_model/3863df319dc04540b1a362feb60bab9a_fbx/Object_2/RootNode/DID00D516C41200E31CB417/Level_1_1/Level_1_Bedroom" parent_id_path=PackedInt32Array(1512900581) index="11" unique_id=691067745]
+visible = false
+
+[node name="door_28_80x210_door__wooden_doormadera_puerta4_tilewood_jpg_02" parent="Sketchfab_model/3863df319dc04540b1a362feb60bab9a_fbx/Object_2/RootNode/DID00D516C41200E31CB417/Level_1_1/Level_1_Bedroom/p_pl_door_28_80x210_266/dp_pl_door_28_80x210_266/door_28_80x210_door2/Object_1712" parent_id_path=PackedInt32Array(567157248) index="0" unique_id=1890836144]
+transform = Transform3D(1, 0, 0, 0, 1.0000002, 0, 0, -8.881784e-16, 1.0000002, 0, 0, -1.7414551)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="2" unique_id=1301957566]
+shape = SubResource("ConcavePolygonShape3D_gljqu")
+
+[node name="Sketchfab_Scene" parent="." index="3" unique_id=506715390 instance=ExtResource("2_gljqu")]
+transform = Transform3D(-0.01802154, 0, 0.008673182, 0, 0.02, 0, -0.008673182, 0, -0.01802154, 4.924302, 3.5539925, -3.3998063)

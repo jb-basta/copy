@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dtfcs2sdvhrne"]
+
+[ext_resource type="Script" uid="uid://b56q2hf4eaott" path="res://player/piano_minigame.gd" id="1_piano"]
+
+[node name="PianoMinigame" type="CanvasLayer" unique_id=1118575917]
+script = ExtResource("1_piano")

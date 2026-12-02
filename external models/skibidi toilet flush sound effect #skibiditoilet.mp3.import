@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bxyqd00jkecuj"
+path="res://.godot/imported/skibidi toilet flush sound effect #skibiditoilet.mp3-a800e1cef084f1b05910afe988d178ca.mp3str"
+
+[deps]
+
+source_file="res://external models/skibidi toilet flush sound effect #skibiditoilet.mp3"
+dest_files=["res://.godot/imported/skibidi toilet flush sound effect #skibiditoilet.mp3-a800e1cef084f1b05910afe988d178ca.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bsrfx4rtl45td"]
+
+[node name="Interact_Prompt" type="CanvasLayer" unique_id=74523983]
+
+[node name="InteractLabel" type="Label" parent="." unique_id=1856033489]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 47.0
+offset_top = -24.0
+offset_right = 270.0
+offset_bottom = 24.0
+grow_vertical = 2
+theme_override_colors/font_outline_color = Color(0.07058824, 0.07058824, 0.07058824, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 33
+text = "Press \"E\" to Pack"

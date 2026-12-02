@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dve384ksf81vf"]
+
+[ext_resource type="PackedScene" uid="uid://ctxkrg4b8awmd" path="res://external models/sea_of_thieves_-_music_box.glb" id="1_dpdlr"]
+[ext_resource type="Script" uid="uid://bspqrrp2717hk" path="res://cutscenes/music_box.gd" id="2_wdrwe"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wdrwe"]
+size = Vector3(3.3041992, 3.2106934, 3.935608)
+
+[node name="Musicbox" unique_id=506715390 instance=ExtResource("1_dpdlr")]
+transform = Transform3D(0.02, 0, 0, 0, 0.02, 0, 0, 0, 0.02, 0, 0, 0)
+script = ExtResource("2_wdrwe")
+
+[node name="group1" parent="Sketchfab_model/2da5224adaac4a64872b4959294be547_fbx/Object_2/RootNode" parent_id_path=PackedInt32Array(648826825) index="0" unique_id=1019481724]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.34044936, 3.8671653, 3.4869595e-07)
+
+[node name="Haut" parent="Sketchfab_model/2da5224adaac4a64872b4959294be547_fbx/Object_2/RootNode/group1" index="0" unique_id=865268572]
+transform = Transform3D(0.009140855, 0, 0, 0, 0.009140855, 0, 0, 0, 0.009140855, 0.26470345, 1.9530245, 0.22357723)
+
+[node name="Clef" parent="Sketchfab_model/2da5224adaac4a64872b4959294be547_fbx/Object_2/RootNode/Music_box/box" parent_id_path=PackedInt32Array(1283449116) index="0" unique_id=94891823]
+transform = Transform3D(0.009140855, 0, 0, 0, 0.009140855, 0, 0, 0, 0.009140855, -0.065185286, 1.7492591, 6.9832463)
+
+[node name="pasted__Roue" parent="Sketchfab_model/2da5224adaac4a64872b4959294be547_fbx/Object_2/RootNode/group2/pasted__Music_box2/pasted__box2" parent_id_path=PackedInt32Array(2073464130) index="0" unique_id=785561968]
+transform = Transform3D(0.009140855, 0, 0, 0, 0.009140855, 0, 0, 0, 0.009140855, -3.4387734, 4.169745, 4.184351e-07)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="2" unique_id=1353515057]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=1613046290]
+transform = Transform3D(4, 0, 0, 0, 3.9999769, -0.013613543, 0, 0.013613543, 3.9999769, 0.19562599, 6.1764827, -3.2253518)
+shape = SubResource("BoxShape3D_wdrwe")

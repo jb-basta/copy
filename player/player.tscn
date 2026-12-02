@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://cy5n7t8m1npot"]
+
+[ext_resource type="Script" uid="uid://cj7cc3yql5lju" path="res://player/player.gd" id="1_rkbax"]
+[ext_resource type="Script" uid="uid://dbopcf43650ye" path="res://player/fp_cam.gd" id="2_g1dw6"]
+[ext_resource type="Script" uid="uid://n0fedsltwag5" path="res://player/player_interact.gd" id="3_g1dw6"]
+[ext_resource type="PackedScene" uid="uid://c2dd033a2j0ss" path="res://ui/player_ui.tscn" id="4_yw30f"]
+[ext_resource type="PackedScene" uid="uid://bsrfx4rtl45td" path="res://player/interact_prompt.tscn" id="5_qjkh3"]
+[ext_resource type="Script" uid="uid://gutih1osuses" path="res://player/interact_prompt.gd" id="6_g6k8r"]
+[ext_resource type="PackedScene" uid="uid://buujlbrg7iao7" path="res://player/typewriter_minigame.tscn" id="7_boad6"]
+[ext_resource type="PackedScene" uid="uid://8lv6eeg6iyft" path="res://player/telephone_ui.tscn" id="8_rgyib"]
+[ext_resource type="PackedScene" uid="uid://dvnu3e32tyell" path="res://code_input_ui.tscn" id="9_hg6s5"]
+[ext_resource type="PackedScene" uid="uid://2dsfwn7jyyw0" path="res://fade_screen.tscn" id="10_8t03j"]
+[ext_resource type="PackedScene" uid="uid://conr60qmmegjw" path="res://ui/flashback_ui.tscn" id="11_2ieo8"]
+[ext_resource type="PackedScene" path="res://player/piano_minigame.tscn" id="12_ebec5"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_kqu6x"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_oul6g"]
+
+[node name="Player" type="CharacterBody3D" unique_id=1923137767 groups=["player"]]
+script = ExtResource("1_rkbax")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=735383160]
+shape = SubResource("CapsuleShape3D_kqu6x")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2064632372]
+mesh = SubResource("CapsuleMesh_oul6g")
+
+[node name="head" type="Node3D" parent="." unique_id=566669907]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.040808685, 0.5797746, 0.026109695)
+visible = false
+script = ExtResource("2_g1dw6")
+
+[node name="Camera3D" type="Camera3D" parent="head" unique_id=1293692801]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04254052, -0.025756598, -0.40396056)
+fov = 70.46034
+
+[node name="RayCast3D" type="RayCast3D" parent="head" unique_id=742352463]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, -0.048107207)
+target_position = Vector3(0, -2.5, 0)
+script = ExtResource("3_g1dw6")
+
+[node name="player_UI" parent="." unique_id=674221913 instance=ExtResource("4_yw30f")]
+
+[node name="Interact_Prompt" parent="." unique_id=74523983 groups=["interact_prompt"] instance=ExtResource("5_qjkh3")]
+script = ExtResource("6_g6k8r")
+
+[node name="TypewriterMinigame" parent="." unique_id=2010043045 groups=["typewriter_minigame"] instance=ExtResource("7_boad6")]
+
+[node name="TelephoneUI" parent="." unique_id=545696268 groups=["telephone_ui"] instance=ExtResource("8_rgyib")]
+
+[node name="CodeInputUI" parent="." unique_id=877139113 groups=["code_input_ui"] instance=ExtResource("9_hg6s5")]
+
+[node name="FootstepPlayer" type="AudioStreamPlayer" parent="." unique_id=384026872]
+
+[node name="FadeScreen" parent="." unique_id=923965026 groups=["fade_screen"] instance=ExtResource("10_8t03j")]
+
+[node name="FlashbackUI" parent="." unique_id=1894909735 groups=["flashback_ui"] instance=ExtResource("11_2ieo8")]
+
+[node name="PianoMinigame" parent="." unique_id=866318904 instance=ExtResource("12_ebec5")]
